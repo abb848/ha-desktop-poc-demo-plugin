@@ -29,7 +29,7 @@ It runs in a sandbox: it can't see your Home Assistant token or address, your fi
 
 ```
 ha-desktop-plugins.json   the manifest HA Desktop reads (a list, so one repo can hold several plugins)
-wit/plugin.wit            the plugin API, copied from ha-desktop-poc/wit (version 0.1.0)
+wit/plugin.wit            the plugin API, copied from ha-desktop-poc/wit (version 0.2.0)
 src/app.py                entry point: registers the `guest` implementation
 src/quick_toggle/         the plugin
 build.py                  builds dist/demo_quick_toggle.wasm and writes its sha256 into the manifest
@@ -54,7 +54,7 @@ release with the tag `v<version>` and attach `dist/demo_quick_toggle.wasm`.
 ## Writing plugins in Python: notes from the POC
 
 - The plugin is a class registered with `@guest`; host functions are plain functions in
-  `wit.imports.ha_desktop.plugin_v0_1.host`. WIT `result` errors arrive as `componentize_py_types.Err` exceptions,
+  `wit.imports.ha_desktop.plugin_v0_2.host`. WIT `result` errors arrive as `componentize_py_types.Err` exceptions,
   and WIT variants are separate classes (`Event_StateChanged`, `Widget_Toggle`...) with a `.value`.
 - The component bundles a Python interpreter: about 17 MB, against 65 KB for a similar Rust plugin.
 - Only pure-Python dependencies work, and they are bundled at build time. Anything that needs files, the network or

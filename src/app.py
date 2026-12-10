@@ -1,6 +1,6 @@
 """Entry point for componentize-py: registers the implementation of the `guest` interface."""
 
-from wit.exports.ha_desktop.plugin_v0_1.guest import guest
+from wit.exports.ha_desktop.plugin_v0_2.guest import guest
 
 from quick_toggle.plugin import QuickToggle
 

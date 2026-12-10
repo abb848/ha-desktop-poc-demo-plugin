@@ -7,8 +7,8 @@ from __future__ import annotations
 
 import json
 
-from wit.imports.ha_desktop.plugin_v0_1 import host
-from wit.imports.ha_desktop.plugin_v0_1.types import (
+from wit.imports.ha_desktop.plugin_v0_2 import host
+from wit.imports.ha_desktop.plugin_v0_2.types import (
     Error_Failed,
     Error_NotConnected,
     Error_NotFound,

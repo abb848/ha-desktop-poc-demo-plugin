@@ -2,8 +2,8 @@
 
 from __future__ import annotations
 
-from wit.imports.ha_desktop.plugin_v0_1 import host
-from wit.imports.ha_desktop.plugin_v0_1.types import (
+from wit.imports.ha_desktop.plugin_v0_2 import host
+from wit.imports.ha_desktop.plugin_v0_2.types import (
     Event_Connection,
     Event_StateChanged,
     LogLevel,
