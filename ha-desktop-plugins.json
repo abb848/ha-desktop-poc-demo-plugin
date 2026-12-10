@@ -1,0 +1,21 @@
+{
+  "manifest_version": 1,
+  "plugins": [
+    {
+      "id": "demo-quick-toggle",
+      "name": "Quick toggle (demo)",
+      "version": "0.1.0",
+      "description": "Shows an entity's state with a toggle button",
+      "api_version": 1,
+      "release_tag": "v0.1.0",
+      "asset": "demo_quick_toggle.wasm",
+      "sha256": "313de41f98f1aa426e48fe9013b88d4f1eac3fcf16575f79ab3f40038c37cf46",
+      "permissions": [
+        "ha.read:$entity",
+        "ha.call:homeassistant.toggle@$entity",
+        "ha.events:state_changed",
+        "ui.pages"
+      ]
+    }
+  ]
+}
